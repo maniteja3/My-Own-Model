@@ -1,0 +1,14 @@
+{
+  "batch_size": 8,
+  "max_steps": 500,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "eval_interval": 100,
+  "eval_batches": 3,
+  "checkpoint_interval": 250,
+  "gradient_clip": 1.0,
+  "seed": 1337,
+  "device": "auto",
+  "gradient_accumulation_steps": 1,
+  "precision": "auto"
+}

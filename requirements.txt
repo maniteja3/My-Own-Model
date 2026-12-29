@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+tqdm
+pytest
+psycopg[binary]>=3.2,<4
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx2>=2,<3
+PyJWT[crypto]>=2.10,<3

@@ -1,0 +1,16 @@
+{"instruction":"Say hello.","response":"Hello."}
+{"instruction":"Repeat exactly: red.","response":"red."}
+{"instruction":"What is two plus three?","response":"Five."}
+{"instruction":"Name the first month of the year.","response":"January."}
+{"instruction":"Change this word to uppercase: moon.","response":"MOON."}
+{"instruction":"What is the opposite of hot?","response":"cold."}
+{"instruction":"Count the letters in cat.","response":"Three."}
+{"instruction":"Add a period to this word: hello","response":"hello."}
+{"instruction":"Say goodbye.","response":"Goodbye."}
+{"instruction":"What is ten minus four?","response":"Six."}
+{"instruction":"What is the first letter of the alphabet?","response":"A."}
+{"instruction":"Repeat exactly: HELIOS.","response":"HELIOS."}
+{"instruction":"Which is larger, eight or three?","response":"Eight."}
+{"instruction":"Answer with one word. What color is grass?","response":"green."}
+{"instruction":"What is six divided by two?","response":"Three."}
+{"instruction":"Change this word to uppercase: star.","response":"STAR."}

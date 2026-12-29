@@ -1,0 +1,1238 @@
+{
+    "source":  "Wikidata",
+    "source_url":  "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "license":  "CC0 1.0",
+    "property":  "P36 (capital)",
+    "facts":  [
+                  {
+                      "country":  "Malaysia",
+                      "country_id":  "Q833",
+                      "capital":  "Kuala Lumpur",
+                      "capital_id":  "Q1865"
+                  },
+                  {
+                      "country":  "Maldives",
+                      "country_id":  "Q826",
+                      "capital":  "Malé",
+                      "capital_id":  "Q9347"
+                  },
+                  {
+                      "country":  "Lebanon",
+                      "country_id":  "Q822",
+                      "capital":  "Beirut",
+                      "capital_id":  "Q3820"
+                  },
+                  {
+                      "country":  "Oman",
+                      "country_id":  "Q842",
+                      "capital":  "Muscat",
+                      "capital_id":  "Q3826"
+                  },
+                  {
+                      "country":  "Nepal",
+                      "country_id":  "Q837",
+                      "capital":  "Kathmandu",
+                      "capital_id":  "Q3037"
+                  },
+                  {
+                      "country":  "Myanmar",
+                      "country_id":  "Q836",
+                      "capital":  "Naypyidaw",
+                      "capital_id":  "Q37400"
+                  },
+                  {
+                      "country":  "Nicaragua",
+                      "country_id":  "Q811",
+                      "capital":  "Managua",
+                      "capital_id":  "Q131546626"
+                  },
+                  {
+                      "country":  "Jordan",
+                      "country_id":  "Q810",
+                      "capital":  "Amman",
+                      "capital_id":  "Q3805"
+                  },
+                  {
+                      "country":  "Panama",
+                      "country_id":  "Q804",
+                      "capital":  "Panama City",
+                      "capital_id":  "Q3306"
+                  },
+                  {
+                      "country":  "Laos",
+                      "country_id":  "Q819",
+                      "capital":  "Vientiane",
+                      "capital_id":  "Q9326"
+                  },
+                  {
+                      "country":  "Kuwait",
+                      "country_id":  "Q817",
+                      "capital":  "Kuwait City",
+                      "capital_id":  "Q35178"
+                  },
+                  {
+                      "country":  "Kyrgyzstan",
+                      "country_id":  "Q813",
+                      "capital":  "Bishkek",
+                      "capital_id":  "Q9361"
+                  },
+                  {
+                      "country":  "Pakistan",
+                      "country_id":  "Q843",
+                      "capital":  "Islamabad",
+                      "capital_id":  "Q1362"
+                  },
+                  {
+                      "country":  "South Korea",
+                      "country_id":  "Q884",
+                      "capital":  "Seoul",
+                      "capital_id":  "Q8684"
+                  },
+                  {
+                      "country":  "Vietnam",
+                      "country_id":  "Q881",
+                      "capital":  "Hanoi",
+                      "capital_id":  "Q1858"
+                  },
+                  {
+                      "country":  "United Arab Emirates",
+                      "country_id":  "Q878",
+                      "capital":  "Abu Dhabi",
+                      "capital_id":  "Q1519"
+                  },
+                  {
+                      "country":  "Mali",
+                      "country_id":  "Q912",
+                      "capital":  "Bamako",
+                      "capital_id":  "Q3703"
+                  },
+                  {
+                      "country":  "Bangladesh",
+                      "country_id":  "Q902",
+                      "capital":  "Dhaka",
+                      "capital_id":  "Q1354"
+                  },
+                  {
+                      "country":  "Afghanistan",
+                      "country_id":  "Q889",
+                      "capital":  "Kabul",
+                      "capital_id":  "Q5838"
+                  },
+                  {
+                      "country":  "Syria",
+                      "country_id":  "Q858",
+                      "capital":  "Damascus",
+                      "capital_id":  "Q3766"
+                  },
+                  {
+                      "country":  "Saudi Arabia",
+                      "country_id":  "Q851",
+                      "capital":  "Riyadh",
+                      "capital_id":  "Q3692"
+                  },
+                  {
+                      "country":  "Qatar",
+                      "country_id":  "Q846",
+                      "capital":  "Doha",
+                      "capital_id":  "Q3861"
+                  },
+                  {
+                      "country":  "Turkmenistan",
+                      "country_id":  "Q874",
+                      "capital":  "Ashgabat",
+                      "capital_id":  "Q23438"
+                  },
+                  {
+                      "country":  "Thailand",
+                      "country_id":  "Q869",
+                      "capital":  "Bangkok",
+                      "capital_id":  "Q1861"
+                  },
+                  {
+                      "country":  "Tajikistan",
+                      "country_id":  "Q863",
+                      "capital":  "Dushanbe",
+                      "capital_id":  "Q9365"
+                  },
+                  {
+                      "country":  "Israel",
+                      "country_id":  "Q801",
+                      "capital":  "Jerusalem",
+                      "capital_id":  "Q1218"
+                  },
+                  {
+                      "country":  "Trinidad and Tobago",
+                      "country_id":  "Q754",
+                      "capital":  "Port of Spain",
+                      "capital_id":  "Q39178"
+                  },
+                  {
+                      "country":  "Cook Islands",
+                      "country_id":  "Q26988",
+                      "capital":  "Avarua",
+                      "capital_id":  "Q170482"
+                  },
+                  {
+                      "country":  "Sint Maarten",
+                      "country_id":  "Q26273",
+                      "capital":  "Philipsburg",
+                      "capital_id":  "Q30958"
+                  },
+                  {
+                      "country":  "Saint Kitts and Nevis",
+                      "country_id":  "Q763",
+                      "capital":  "Basseterre",
+                      "capital_id":  "Q41295"
+                  },
+                  {
+                      "country":  "Saint Lucia",
+                      "country_id":  "Q760",
+                      "capital":  "Castries",
+                      "capital_id":  "Q41699"
+                  },
+                  {
+                      "country":  "Saint Vincent and the Grenadines",
+                      "country_id":  "Q757",
+                      "capital":  "Kingstown",
+                      "capital_id":  "Q41474"
+                  },
+                  {
+                      "country":  "Emirate of Al Qawasim",
+                      "country_id":  "Q131588685",
+                      "capital":  "Ras al-Khaimah",
+                      "capital_id":  "Q2126436"
+                  },
+                  {
+                      "country":  "Pahlavi Iran",
+                      "country_id":  "Q107258515",
+                      "capital":  "Tehran",
+                      "capital_id":  "Q3616"
+                  },
+                  {
+                      "country":  "Sultanate of Muscat",
+                      "country_id":  "Q16881283",
+                      "capital":  "Muscat",
+                      "capital_id":  "Q3826"
+                  },
+                  {
+                      "country":  "Curaçao",
+                      "country_id":  "Q25279",
+                      "capital":  "Willemstad",
+                      "capital_id":  "Q132679"
+                  },
+                  {
+                      "country":  "Colombia",
+                      "country_id":  "Q739",
+                      "capital":  "Bogotá",
+                      "capital_id":  "Q2841"
+                  },
+                  {
+                      "country":  "Maragheh Khanate",
+                      "country_id":  "Q140030295",
+                      "capital":  "Maragheh",
+                      "capital_id":  "Q605021"
+                  },
+                  {
+                      "country":  "Jamaica",
+                      "country_id":  "Q766",
+                      "capital":  "Kingston",
+                      "capital_id":  "Q34692"
+                  },
+                  {
+                      "country":  "El Salvador",
+                      "country_id":  "Q792",
+                      "capital":  "San Salvador",
+                      "capital_id":  "Q3110"
+                  },
+                  {
+                      "country":  "Haiti",
+                      "country_id":  "Q790",
+                      "capital":  "Port-au-Prince",
+                      "capital_id":  "Q34261"
+                  },
+                  {
+                      "country":  "Dominican Republic",
+                      "country_id":  "Q786",
+                      "capital":  "Santo Domingo",
+                      "capital_id":  "Q34820"
+                  },
+                  {
+                      "country":  "Costa Rica",
+                      "country_id":  "Q800",
+                      "capital":  "San José",
+                      "capital_id":  "Q3070"
+                  },
+                  {
+                      "country":  "Iraq",
+                      "country_id":  "Q796",
+                      "capital":  "Baghdad",
+                      "capital_id":  "Q1530"
+                  },
+                  {
+                      "country":  "Iran",
+                      "country_id":  "Q794",
+                      "capital":  "Tehran",
+                      "capital_id":  "Q3616"
+                  },
+                  {
+                      "country":  "The Bahamas",
+                      "country_id":  "Q778",
+                      "capital":  "Nassau",
+                      "capital_id":  "Q2467"
+                  },
+                  {
+                      "country":  "Guatemala",
+                      "country_id":  "Q774",
+                      "capital":  "Guatemala City",
+                      "capital_id":  "Q1555"
+                  },
+                  {
+                      "country":  "Grenada",
+                      "country_id":  "Q769",
+                      "capital":  "St. George\u0027s",
+                      "capital_id":  "Q41547"
+                  },
+                  {
+                      "country":  "Dominica",
+                      "country_id":  "Q784",
+                      "capital":  "Roseau",
+                      "capital_id":  "Q36281"
+                  },
+                  {
+                      "country":  "Honduras",
+                      "country_id":  "Q783",
+                      "capital":  "Tegucigalpa",
+                      "capital_id":  "Q3238"
+                  },
+                  {
+                      "country":  "Antigua and Barbuda",
+                      "country_id":  "Q781",
+                      "capital":  "St. John\u0027s",
+                      "capital_id":  "Q36262"
+                  },
+                  {
+                      "country":  "Mauritius",
+                      "country_id":  "Q1027",
+                      "capital":  "Port Louis",
+                      "capital_id":  "Q3929"
+                  },
+                  {
+                      "country":  "Mauritania",
+                      "country_id":  "Q1025",
+                      "capital":  "Nouakchott",
+                      "capital_id":  "Q3688"
+                  },
+                  {
+                      "country":  "Malawi",
+                      "country_id":  "Q1020",
+                      "capital":  "Lilongwe",
+                      "capital_id":  "Q3876"
+                  },
+                  {
+                      "country":  "Namibia",
+                      "country_id":  "Q1030",
+                      "capital":  "Windhoek",
+                      "capital_id":  "Q3935"
+                  },
+                  {
+                      "country":  "Mozambique",
+                      "country_id":  "Q1029",
+                      "capital":  "Maputo",
+                      "capital_id":  "Q3889"
+                  },
+                  {
+                      "country":  "Morocco",
+                      "country_id":  "Q1028",
+                      "capital":  "Rabat",
+                      "capital_id":  "Q3551"
+                  },
+                  {
+                      "country":  "Lesotho",
+                      "country_id":  "Q1013",
+                      "capital":  "Maseru",
+                      "capital_id":  "Q3909"
+                  },
+                  {
+                      "country":  "Cape Verde",
+                      "country_id":  "Q1011",
+                      "capital":  "Praia",
+                      "capital_id":  "Q3751"
+                  },
+                  {
+                      "country":  "Cameroon",
+                      "country_id":  "Q1009",
+                      "capital":  "Yaoundé",
+                      "capital_id":  "Q3808"
+                  },
+                  {
+                      "country":  "Madagascar",
+                      "country_id":  "Q1019",
+                      "capital":  "Antananarivo",
+                      "capital_id":  "Q3915"
+                  },
+                  {
+                      "country":  "Libya",
+                      "country_id":  "Q1016",
+                      "capital":  "Tripoli",
+                      "capital_id":  "Q3579"
+                  },
+                  {
+                      "country":  "Liberia",
+                      "country_id":  "Q1014",
+                      "capital":  "Monrovia",
+                      "capital_id":  "Q3748"
+                  },
+                  {
+                      "country":  "Niger",
+                      "country_id":  "Q1032",
+                      "capital":  "Niamey",
+                      "capital_id":  "Q3674"
+                  },
+                  {
+                      "country":  "Sudan",
+                      "country_id":  "Q1049",
+                      "capital":  "Khartoum",
+                      "capital_id":  "Q1963"
+                  },
+                  {
+                      "country":  "Somalia",
+                      "country_id":  "Q1045",
+                      "capital":  "Mogadishu",
+                      "capital_id":  "Q2449"
+                  },
+                  {
+                      "country":  "Sierra Leone",
+                      "country_id":  "Q1044",
+                      "capital":  "Freetown",
+                      "capital_id":  "Q3780"
+                  },
+                  {
+                      "country":  "Northern Cyprus",
+                      "country_id":  "Q23681",
+                      "capital":  "North Nicosia",
+                      "capital_id":  "Q2762100"
+                  },
+                  {
+                      "country":  "Aruba",
+                      "country_id":  "Q21203",
+                      "capital":  "Oranjestad",
+                      "capital_id":  "Q131243"
+                  },
+                  {
+                      "country":  "Kosovo",
+                      "country_id":  "Q1246",
+                      "capital":  "Pristina",
+                      "capital_id":  "Q25270"
+                  },
+                  {
+                      "country":  "Rwanda",
+                      "country_id":  "Q1037",
+                      "capital":  "Kigali",
+                      "capital_id":  "Q3859"
+                  },
+                  {
+                      "country":  "Uganda",
+                      "country_id":  "Q1036",
+                      "capital":  "Kampala",
+                      "capital_id":  "Q3894"
+                  },
+                  {
+                      "country":  "Nigeria",
+                      "country_id":  "Q1033",
+                      "capital":  "Abuja",
+                      "capital_id":  "Q3787"
+                  },
+                  {
+                      "country":  "Seychelles",
+                      "country_id":  "Q1042",
+                      "capital":  "Victoria",
+                      "capital_id":  "Q3940"
+                  },
+                  {
+                      "country":  "Senegal",
+                      "country_id":  "Q1041",
+                      "capital":  "Dakar",
+                      "capital_id":  "Q3718"
+                  },
+                  {
+                      "country":  "São Tomé and Príncipe",
+                      "country_id":  "Q1039",
+                      "capital":  "São Tomé",
+                      "capital_id":  "Q3932"
+                  },
+                  {
+                      "country":  "Ivory Coast",
+                      "country_id":  "Q1008",
+                      "capital":  "Yamoussoukro",
+                      "capital_id":  "Q3768"
+                  },
+                  {
+                      "country":  "Zambia",
+                      "country_id":  "Q953",
+                      "capital":  "Lusaka",
+                      "capital_id":  "Q3881"
+                  },
+                  {
+                      "country":  "Tunisia",
+                      "country_id":  "Q948",
+                      "capital":  "Tunis",
+                      "capital_id":  "Q3572"
+                  },
+                  {
+                      "country":  "Togo",
+                      "country_id":  "Q945",
+                      "capital":  "Lomé",
+                      "capital_id":  "Q3792"
+                  },
+                  {
+                      "country":  "Benin",
+                      "country_id":  "Q962",
+                      "capital":  "Porto-Novo",
+                      "capital_id":  "Q3799"
+                  },
+                  {
+                      "country":  "South Sudan",
+                      "country_id":  "Q958",
+                      "capital":  "Juba",
+                      "capital_id":  "Q1947"
+                  },
+                  {
+                      "country":  "Zimbabwe",
+                      "country_id":  "Q954",
+                      "capital":  "Harare",
+                      "capital_id":  "Q3921"
+                  },
+                  {
+                      "country":  "Brunei",
+                      "country_id":  "Q921",
+                      "capital":  "Bandar Seri Begawan",
+                      "capital_id":  "Q9279"
+                  },
+                  {
+                      "country":  "Bhutan",
+                      "country_id":  "Q917",
+                      "capital":  "Thimphu",
+                      "capital_id":  "Q9270"
+                  },
+                  {
+                      "country":  "Angola",
+                      "country_id":  "Q916",
+                      "capital":  "Luanda",
+                      "capital_id":  "Q3897"
+                  },
+                  {
+                      "country":  "Central African Republic",
+                      "country_id":  "Q929",
+                      "capital":  "Bangui",
+                      "capital_id":  "Q3832"
+                  },
+                  {
+                      "country":  "Philippines",
+                      "country_id":  "Q928",
+                      "capital":  "Manila",
+                      "capital_id":  "Q1461"
+                  },
+                  {
+                      "country":  "Tanzania",
+                      "country_id":  "Q924",
+                      "capital":  "Dodoma",
+                      "capital_id":  "Q3866"
+                  },
+                  {
+                      "country":  "Botswana",
+                      "country_id":  "Q963",
+                      "capital":  "Gaborone",
+                      "capital_id":  "Q3919"
+                  },
+                  {
+                      "country":  "Gabon",
+                      "country_id":  "Q1000",
+                      "capital":  "Libreville",
+                      "capital_id":  "Q3825"
+                  },
+                  {
+                      "country":  "Eritrea",
+                      "country_id":  "Q986",
+                      "capital":  "Asmara",
+                      "capital_id":  "Q3642"
+                  },
+                  {
+                      "country":  "Equatorial Guinea",
+                      "country_id":  "Q983",
+                      "capital":  "Ciudad de la Paz",
+                      "capital_id":  "Q1140136"
+                  },
+                  {
+                      "country":  "Guinea-Bissau",
+                      "country_id":  "Q1007",
+                      "capital":  "Bissau",
+                      "capital_id":  "Q3739"
+                  },
+                  {
+                      "country":  "Guinea",
+                      "country_id":  "Q1006",
+                      "capital":  "Conakry",
+                      "capital_id":  "Q3733"
+                  },
+                  {
+                      "country":  "The Gambia",
+                      "country_id":  "Q1005",
+                      "capital":  "Banjul",
+                      "capital_id":  "Q3726"
+                  },
+                  {
+                      "country":  "Comoros",
+                      "country_id":  "Q970",
+                      "capital":  "Moroni",
+                      "capital_id":  "Q3901"
+                  },
+                  {
+                      "country":  "Burundi",
+                      "country_id":  "Q967",
+                      "capital":  "Gitega",
+                      "capital_id":  "Q167551"
+                  },
+                  {
+                      "country":  "Burkina Faso",
+                      "country_id":  "Q965",
+                      "capital":  "Ouagadougou",
+                      "capital_id":  "Q3777"
+                  },
+                  {
+                      "country":  "Djibouti",
+                      "country_id":  "Q977",
+                      "capital":  "Djibouti",
+                      "capital_id":  "Q3604"
+                  },
+                  {
+                      "country":  "Democratic Republic of the Congo",
+                      "country_id":  "Q974",
+                      "capital":  "Kinshasa",
+                      "capital_id":  "Q3838"
+                  },
+                  {
+                      "country":  "Republic of the Congo",
+                      "country_id":  "Q971",
+                      "capital":  "Brazzaville",
+                      "capital_id":  "Q3844"
+                  },
+                  {
+                      "country":  "Emirate of Lengeh",
+                      "country_id":  "Q12191529",
+                      "capital":  "Bandar Lengeh",
+                      "capital_id":  "Q388620"
+                  },
+                  {
+                      "country":  "Iceland",
+                      "country_id":  "Q189",
+                      "capital":  "Reykjavík",
+                      "capital_id":  "Q1764"
+                  },
+                  {
+                      "country":  "Belarus",
+                      "country_id":  "Q184",
+                      "capital":  "Minsk",
+                      "capital_id":  "Q2280"
+                  },
+                  {
+                      "country":  "Germany",
+                      "country_id":  "Q183",
+                      "capital":  "Berlin",
+                      "capital_id":  "Q64"
+                  },
+                  {
+                      "country":  "Ukraine",
+                      "country_id":  "Q212",
+                      "capital":  "Kyiv",
+                      "capital_id":  "Q1899"
+                  },
+                  {
+                      "country":  "Latvia",
+                      "country_id":  "Q211",
+                      "capital":  "Riga",
+                      "capital_id":  "Q1773"
+                  },
+                  {
+                      "country":  "Estonia",
+                      "country_id":  "Q191",
+                      "capital":  "Tallinn",
+                      "capital_id":  "Q1770"
+                  },
+                  {
+                      "country":  "United Kingdom",
+                      "country_id":  "Q145",
+                      "capital":  "London",
+                      "capital_id":  "Q84"
+                  },
+                  {
+                      "country":  "France",
+                      "country_id":  "Q142",
+                      "capital":  "Paris",
+                      "capital_id":  "Q90"
+                  },
+                  {
+                      "country":  "Ghana",
+                      "country_id":  "Q117",
+                      "capital":  "Accra",
+                      "capital_id":  "Q3761"
+                  },
+                  {
+                      "country":  "Russia",
+                      "country_id":  "Q159",
+                      "capital":  "Moscow",
+                      "capital_id":  "Q649"
+                  },
+                  {
+                      "country":  "Brazil",
+                      "country_id":  "Q155",
+                      "capital":  "Brasília",
+                      "capital_id":  "Q2844"
+                  },
+                  {
+                      "country":  "People\u0027s Republic of China",
+                      "country_id":  "Q148",
+                      "capital":  "Beijing",
+                      "capital_id":  "Q956"
+                  },
+                  {
+                      "country":  "Czech Republic",
+                      "country_id":  "Q213",
+                      "capital":  "Prague",
+                      "capital_id":  "Q1085"
+                  },
+                  {
+                      "country":  "Bosnia and Herzegovina",
+                      "country_id":  "Q225",
+                      "capital":  "Sarajevo",
+                      "capital_id":  "Q11194"
+                  },
+                  {
+                      "country":  "Croatia",
+                      "country_id":  "Q224",
+                      "capital":  "Zagreb",
+                      "capital_id":  "Q1435"
+                  },
+                  {
+                      "country":  "Albania",
+                      "country_id":  "Q222",
+                      "capital":  "Tirana",
+                      "capital_id":  "Q19689"
+                  },
+                  {
+                      "country":  "Cyprus",
+                      "country_id":  "Q229",
+                      "capital":  "Nicosia",
+                      "capital_id":  "Q3856"
+                  },
+                  {
+                      "country":  "Andorra",
+                      "country_id":  "Q228",
+                      "capital":  "Andorra la Vella",
+                      "capital_id":  "Q1863"
+                  },
+                  {
+                      "country":  "Azerbaijan",
+                      "country_id":  "Q227",
+                      "capital":  "Baku",
+                      "capital_id":  "Q9248"
+                  },
+                  {
+                      "country":  "Moldova",
+                      "country_id":  "Q217",
+                      "capital":  "Chișinău",
+                      "capital_id":  "Q21197"
+                  },
+                  {
+                      "country":  "Slovenia",
+                      "country_id":  "Q215",
+                      "capital":  "Ljubljana",
+                      "capital_id":  "Q437"
+                  },
+                  {
+                      "country":  "Slovakia",
+                      "country_id":  "Q214",
+                      "capital":  "Bratislava",
+                      "capital_id":  "Q1780"
+                  },
+                  {
+                      "country":  "North Macedonia",
+                      "country_id":  "Q221",
+                      "capital":  "Skopje",
+                      "capital_id":  "Q384"
+                  },
+                  {
+                      "country":  "Bulgaria",
+                      "country_id":  "Q219",
+                      "capital":  "Sofia",
+                      "capital_id":  "Q472"
+                  },
+                  {
+                      "country":  "Romania",
+                      "country_id":  "Q218",
+                      "capital":  "Bucharest",
+                      "capital_id":  "Q19660"
+                  },
+                  {
+                      "country":  "Ethiopia",
+                      "country_id":  "Q115",
+                      "capital":  "Addis Ababa",
+                      "capital_id":  "Q3624"
+                  },
+                  {
+                      "country":  "Luxembourg",
+                      "country_id":  "Q32",
+                      "capital":  "Luxembourg",
+                      "capital_id":  "Q1842"
+                  },
+                  {
+                      "country":  "Belgium",
+                      "country_id":  "Q31",
+                      "capital":  "Brussels",
+                      "capital_id":  "Q239"
+                  },
+                  {
+                      "country":  "United States",
+                      "country_id":  "Q30",
+                      "capital":  "Washington, D.C.",
+                      "capital_id":  "Q61"
+                  },
+                  {
+                      "country":  "Denmark",
+                      "country_id":  "Q35",
+                      "capital":  "Copenhagen",
+                      "capital_id":  "Q1748"
+                  },
+                  {
+                      "country":  "Sweden",
+                      "country_id":  "Q34",
+                      "capital":  "Stockholm",
+                      "capital_id":  "Q1754"
+                  },
+                  {
+                      "country":  "Finland",
+                      "country_id":  "Q33",
+                      "capital":  "Helsinki",
+                      "capital_id":  "Q1757"
+                  },
+                  {
+                      "country":  "Norway",
+                      "country_id":  "Q20",
+                      "capital":  "Oslo",
+                      "capital_id":  "Q585"
+                  },
+                  {
+                      "country":  "Japan",
+                      "country_id":  "Q17",
+                      "capital":  "Tokyo",
+                      "capital_id":  "Q1490"
+                  },
+                  {
+                      "country":  "Canada",
+                      "country_id":  "Q16",
+                      "capital":  "Ottawa",
+                      "capital_id":  "Q1930"
+                  },
+                  {
+                      "country":  "Spain",
+                      "country_id":  "Q29",
+                      "capital":  "Madrid",
+                      "capital_id":  "Q2807"
+                  },
+                  {
+                      "country":  "Hungary",
+                      "country_id":  "Q28",
+                      "capital":  "Budapest",
+                      "capital_id":  "Q1781"
+                  },
+                  {
+                      "country":  "Republic of Ireland",
+                      "country_id":  "Q27",
+                      "capital":  "Dublin",
+                      "capital_id":  "Q1761"
+                  },
+                  {
+                      "country":  "Poland",
+                      "country_id":  "Q36",
+                      "capital":  "Warsaw",
+                      "capital_id":  "Q270"
+                  },
+                  {
+                      "country":  "Uruguay",
+                      "country_id":  "Q77",
+                      "capital":  "Montevideo",
+                      "capital_id":  "Q1335"
+                  },
+                  {
+                      "country":  "Netherlands",
+                      "country_id":  "Q55",
+                      "capital":  "Amsterdam",
+                      "capital_id":  "Q727"
+                  },
+                  {
+                      "country":  "Portugal",
+                      "country_id":  "Q45",
+                      "capital":  "Lisbon",
+                      "capital_id":  "Q597"
+                  },
+                  {
+                      "country":  "Kenya",
+                      "country_id":  "Q114",
+                      "capital":  "Nairobi",
+                      "capital_id":  "Q3870"
+                  },
+                  {
+                      "country":  "Mexico",
+                      "country_id":  "Q96",
+                      "capital":  "Mexico City",
+                      "capital_id":  "Q1489"
+                  },
+                  {
+                      "country":  "Egypt",
+                      "country_id":  "Q79",
+                      "capital":  "Cairo",
+                      "capital_id":  "Q85"
+                  },
+                  {
+                      "country":  "Switzerland",
+                      "country_id":  "Q39",
+                      "capital":  "Bern",
+                      "capital_id":  "Q70"
+                  },
+                  {
+                      "country":  "Italy",
+                      "country_id":  "Q38",
+                      "capital":  "Rome",
+                      "capital_id":  "Q220"
+                  },
+                  {
+                      "country":  "Lithuania",
+                      "country_id":  "Q37",
+                      "capital":  "Vilnius",
+                      "capital_id":  "Q216"
+                  },
+                  {
+                      "country":  "Turkey",
+                      "country_id":  "Q43",
+                      "capital":  "Ankara",
+                      "capital_id":  "Q3640"
+                  },
+                  {
+                      "country":  "Greece",
+                      "country_id":  "Q41",
+                      "capital":  "Athens",
+                      "capital_id":  "Q1524"
+                  },
+                  {
+                      "country":  "Austria",
+                      "country_id":  "Q40",
+                      "capital":  "Vienna",
+                      "capital_id":  "Q1741"
+                  },
+                  {
+                      "country":  "Palau",
+                      "country_id":  "Q695",
+                      "capital":  "Ngerulmud",
+                      "capital_id":  "Q515229"
+                  },
+                  {
+                      "country":  "Papua New Guinea",
+                      "country_id":  "Q691",
+                      "capital":  "Port Moresby",
+                      "capital_id":  "Q36526"
+                  },
+                  {
+                      "country":  "Vanuatu",
+                      "country_id":  "Q686",
+                      "capital":  "Port Vila",
+                      "capital_id":  "Q37806"
+                  },
+                  {
+                      "country":  "Marshall Islands",
+                      "country_id":  "Q709",
+                      "capital":  "Majuro",
+                      "capital_id":  "Q12919"
+                  },
+                  {
+                      "country":  "Federated States of Micronesia",
+                      "country_id":  "Q702",
+                      "capital":  "Palikir",
+                      "capital_id":  "Q42751"
+                  },
+                  {
+                      "country":  "Nauru",
+                      "country_id":  "Q697",
+                      "capital":  "Yaren District",
+                      "capital_id":  "Q31026"
+                  },
+                  {
+                      "country":  "Tuvalu",
+                      "country_id":  "Q672",
+                      "capital":  "Funafuti",
+                      "capital_id":  "Q34126"
+                  },
+                  {
+                      "country":  "India",
+                      "country_id":  "Q668",
+                      "capital":  "New Delhi",
+                      "capital_id":  "Q987"
+                  },
+                  {
+                      "country":  "New Zealand",
+                      "country_id":  "Q664",
+                      "capital":  "Wellington",
+                      "capital_id":  "Q23661"
+                  },
+                  {
+                      "country":  "Solomon Islands",
+                      "country_id":  "Q685",
+                      "capital":  "Honiara",
+                      "capital_id":  "Q40921"
+                  },
+                  {
+                      "country":  "Samoa",
+                      "country_id":  "Q683",
+                      "capital":  "Apia",
+                      "capital_id":  "Q36260"
+                  },
+                  {
+                      "country":  "Tonga",
+                      "country_id":  "Q678",
+                      "capital":  "Nukuʻalofa",
+                      "capital_id":  "Q38834"
+                  },
+                  {
+                      "country":  "Kiribati",
+                      "country_id":  "Q710",
+                      "capital":  "South Tarawa",
+                      "capital_id":  "Q131233"
+                  },
+                  {
+                      "country":  "Niue",
+                      "country_id":  "Q34020",
+                      "capital":  "Alofi",
+                      "capital_id":  "Q30966"
+                  },
+                  {
+                      "country":  "Kingdom of the Netherlands",
+                      "country_id":  "Q29999",
+                      "capital":  "Amsterdam",
+                      "capital_id":  "Q727"
+                  },
+                  {
+                      "country":  "Ecuador",
+                      "country_id":  "Q736",
+                      "capital":  "Quito",
+                      "capital_id":  "Q2900"
+                  },
+                  {
+                      "country":  "Kingdom of Denmark",
+                      "country_id":  "Q756617",
+                      "capital":  "Copenhagen",
+                      "capital_id":  "Q1748"
+                  },
+                  {
+                      "country":  "Muscat and Oman",
+                      "country_id":  "Q157734",
+                      "capital":  "Muscat",
+                      "capital_id":  "Q3826"
+                  },
+                  {
+                      "country":  "Somaliland",
+                      "country_id":  "Q34754",
+                      "capital":  "Hargeisa",
+                      "capital_id":  "Q168652"
+                  },
+                  {
+                      "country":  "Venezuela",
+                      "country_id":  "Q717",
+                      "capital":  "Caracas",
+                      "capital_id":  "Q1533"
+                  },
+                  {
+                      "country":  "Fiji",
+                      "country_id":  "Q712",
+                      "capital":  "Suva",
+                      "capital_id":  "Q38807"
+                  },
+                  {
+                      "country":  "Mongolia",
+                      "country_id":  "Q711",
+                      "capital":  "Ulaanbaatar",
+                      "capital_id":  "Q23430"
+                  },
+                  {
+                      "country":  "Guyana",
+                      "country_id":  "Q734",
+                      "capital":  "Georgetown",
+                      "capital_id":  "Q10717"
+                  },
+                  {
+                      "country":  "Paraguay",
+                      "country_id":  "Q733",
+                      "capital":  "Asunción",
+                      "capital_id":  "Q2933"
+                  },
+                  {
+                      "country":  "Suriname",
+                      "country_id":  "Q730",
+                      "capital":  "Paramaribo",
+                      "capital_id":  "Q3001"
+                  },
+                  {
+                      "country":  "Chad",
+                      "country_id":  "Q657",
+                      "capital":  "N\u0027Djamena",
+                      "capital_id":  "Q3659"
+                  },
+                  {
+                      "country":  "Belize",
+                      "country_id":  "Q242",
+                      "capital":  "Belmopan",
+                      "capital_id":  "Q3043"
+                  },
+                  {
+                      "country":  "Cuba",
+                      "country_id":  "Q241",
+                      "capital":  "Havana",
+                      "capital_id":  "Q1563"
+                  },
+                  {
+                      "country":  "San Marino",
+                      "country_id":  "Q238",
+                      "capital":  "San Marino",
+                      "capital_id":  "Q1848"
+                  },
+                  {
+                      "country":  "Algeria",
+                      "country_id":  "Q262",
+                      "capital":  "Algiers",
+                      "capital_id":  "Q3561"
+                  },
+                  {
+                      "country":  "Indonesia",
+                      "country_id":  "Q252",
+                      "capital":  "Jakarta",
+                      "capital_id":  "Q3630"
+                  },
+                  {
+                      "country":  "Barbados",
+                      "country_id":  "Q244",
+                      "capital":  "Bridgetown",
+                      "capital_id":  "Q36168"
+                  },
+                  {
+                      "country":  "Malta",
+                      "country_id":  "Q233",
+                      "capital":  "Valletta",
+                      "capital_id":  "Q23800"
+                  },
+                  {
+                      "country":  "Kazakhstan",
+                      "country_id":  "Q232",
+                      "capital":  "Astana",
+                      "capital_id":  "Q1520"
+                  },
+                  {
+                      "country":  "Georgia",
+                      "country_id":  "Q230",
+                      "capital":  "Tbilisi",
+                      "capital_id":  "Q994"
+                  },
+                  {
+                      "country":  "Vatican City",
+                      "country_id":  "Q237",
+                      "capital":  "Vatican City",
+                      "capital_id":  "Q237"
+                  },
+                  {
+                      "country":  "Montenegro",
+                      "country_id":  "Q236",
+                      "capital":  "Podgorica",
+                      "capital_id":  "Q23564"
+                  },
+                  {
+                      "country":  "Monaco",
+                      "country_id":  "Q235",
+                      "capital":  "Monaco",
+                      "capital_id":  "Q235"
+                  },
+                  {
+                      "country":  "Uzbekistan",
+                      "country_id":  "Q265",
+                      "capital":  "Tashkent",
+                      "capital_id":  "Q269"
+                  },
+                  {
+                      "country":  "Peru",
+                      "country_id":  "Q419",
+                      "capital":  "Lima",
+                      "capital_id":  "Q2868"
+                  },
+                  {
+                      "country":  "Argentina",
+                      "country_id":  "Q414",
+                      "capital":  "Buenos Aires",
+                      "capital_id":  "Q1486"
+                  },
+                  {
+                      "country":  "Australia",
+                      "country_id":  "Q408",
+                      "capital":  "Canberra",
+                      "capital_id":  "Q3114"
+                  },
+                  {
+                      "country":  "Timor-Leste",
+                      "country_id":  "Q574",
+                      "capital":  "Dili",
+                      "capital_id":  "Q9310"
+                  },
+                  {
+                      "country":  "Cambodia",
+                      "country_id":  "Q424",
+                      "capital":  "Phnom Penh",
+                      "capital_id":  "Q1850"
+                  },
+                  {
+                      "country":  "North Korea",
+                      "country_id":  "Q423",
+                      "capital":  "Pyongyang",
+                      "capital_id":  "Q18808"
+                  },
+                  {
+                      "country":  "Liechtenstein",
+                      "country_id":  "Q347",
+                      "capital":  "Vaduz",
+                      "capital_id":  "Q1844"
+                  },
+                  {
+                      "country":  "Singapore",
+                      "country_id":  "Q334",
+                      "capital":  "Singapore",
+                      "capital_id":  "Q334"
+                  },
+                  {
+                      "country":  "Chile",
+                      "country_id":  "Q298",
+                      "capital":  "Santiago",
+                      "capital_id":  "Q2887"
+                  },
+                  {
+                      "country":  "Serbia",
+                      "country_id":  "Q403",
+                      "capital":  "Belgrade",
+                      "capital_id":  "Q3711"
+                  },
+                  {
+                      "country":  "Armenia",
+                      "country_id":  "Q399",
+                      "capital":  "Yerevan",
+                      "capital_id":  "Q1953"
+                  },
+                  {
+                      "country":  "Bahrain",
+                      "country_id":  "Q398",
+                      "capital":  "Manama",
+                      "capital_id":  "Q3882"
+                  }
+              ]
+}

@@ -1,0 +1,157 @@
+{
+  "evaluation": "greedy generation and response-only cross-entropy",
+  "dataset_size": 6,
+  "base_model": {
+    "checkpoint": "D:\\own model\\checkpoints\\helios_latest.pt",
+    "examples": 6,
+    "response_loss": 4.189675563260129,
+    "response_perplexity": 66.00137421573078,
+    "exact_match_accuracy": 0.0,
+    "exact_matches": 0,
+    "inference_latency_seconds_mean": 0.02806495000064994,
+    "generated_tokens": 80,
+    "inference_tokens_per_second": 475.08844067153353,
+    "training_seconds": null,
+    "training_metadata": {},
+    "predictions": [
+      {
+        "instruction": "Repeat exactly: gold.",
+        "expected": "gold.",
+        "predicted": "the the the t",
+        "exact_match": false,
+        "latency_seconds": 0.035128100018482655,
+        "generated_tokens": 13
+      },
+      {
+        "instruction": "What is seven plus two?",
+        "expected": "Nine.",
+        "predicted": "the the the t",
+        "exact_match": false,
+        "latency_seconds": 0.020817200012970716,
+        "generated_tokens": 13
+      },
+      {
+        "instruction": "Count the letters in dog.",
+        "expected": "Three.",
+        "predicted": "the the the th",
+        "exact_match": false,
+        "latency_seconds": 0.030353999987710267,
+        "generated_tokens": 14
+      },
+      {
+        "instruction": "What is the opposite of cold?",
+        "expected": "hot.",
+        "predicted": "t the the th",
+        "exact_match": false,
+        "latency_seconds": 0.026372099993750453,
+        "generated_tokens": 12
+      },
+      {
+        "instruction": "Add a period to this word: sun",
+        "expected": "sun.",
+        "predicted": "the the the ",
+        "exact_match": false,
+        "latency_seconds": 0.02581850002752617,
+        "generated_tokens": 12
+      },
+      {
+        "instruction": "Say welcome.",
+        "expected": "Welcome.",
+        "predicted": "t the the the th",
+        "exact_match": false,
+        "latency_seconds": 0.029899799963459373,
+        "generated_tokens": 16
+      }
+    ]
+  },
+  "instruction_tuned_model": {
+    "checkpoint": "D:\\own model\\checkpoints\\helios_sft_latest.pt",
+    "examples": 6,
+    "response_loss": 2.597297850408052,
+    "response_perplexity": 13.427406110019252,
+    "exact_match_accuracy": 0.0,
+    "exact_matches": 0,
+    "inference_latency_seconds_mean": 0.017751483314593013,
+    "generated_tokens": 39,
+    "inference_tokens_per_second": 366.16658364861973,
+    "training_seconds": 1.2242093000095338,
+    "training_metadata": {
+      "kind": "supervised_instruction_finetune",
+      "training_config": {
+        "batch_size": 4,
+        "max_steps": 50,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "eval_interval": 10,
+        "gradient_clip": 1.0,
+        "seed": 1337,
+        "device": "auto"
+      },
+      "training_seconds": 1.2242093000095338,
+      "final_train_loss": 2.265042543411255,
+      "best_validation_loss": 2.951444625854492
+    },
+    "predictions": [
+      {
+        "instruction": "Repeat exactly: gold.",
+        "expected": "gold.",
+        "predicted": "Theee.",
+        "exact_match": false,
+        "latency_seconds": 0.018201099999714643,
+        "generated_tokens": 6
+      },
+      {
+        "instruction": "What is seven plus two?",
+        "expected": "Nine.",
+        "predicted": "The.",
+        "exact_match": false,
+        "latency_seconds": 0.013638199947308749,
+        "generated_tokens": 4
+      },
+      {
+        "instruction": "Count the letters in dog.",
+        "expected": "Three.",
+        "predicted": "A<unk>.",
+        "exact_match": false,
+        "latency_seconds": 0.007460099994204938,
+        "generated_tokens": 3
+      },
+      {
+        "instruction": "What is the opposite of cold?",
+        "expected": "hot.",
+        "predicted": "Theeeeeeeee.",
+        "exact_match": false,
+        "latency_seconds": 0.03147979994537309,
+        "generated_tokens": 12
+      },
+      {
+        "instruction": "Add a period to this word: sun",
+        "expected": "sun.",
+        "predicted": "Theee.",
+        "exact_match": false,
+        "latency_seconds": 0.017757900001015514,
+        "generated_tokens": 6
+      },
+      {
+        "instruction": "Say welcome.",
+        "expected": "Welcome.",
+        "predicted": "Allllle.",
+        "exact_match": false,
+        "latency_seconds": 0.01797179999994114,
+        "generated_tokens": 8
+      }
+    ]
+  },
+  "changes": {
+    "exact_match_accuracy": 0.0,
+    "response_loss": -1.5923777128520764
+  },
+  "overfitting_signal": true,
+  "limitations": [
+    "The authored test set is tiny and covers only simple, constrained tasks.",
+    "Exact match is not a measure of broad instruction-following ability.",
+    "This evaluation does not verify factual accuracy or detect hallucinations.",
+    "A mismatch on a factual prompt may be unsupported output; review predictions.",
+    "The base checkpoint does not record its original training duration."
+  ]
+}

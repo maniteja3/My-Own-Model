@@ -1,0 +1,12 @@
+{
+  "vocab_size": 79,
+  "block_size": 128,
+  "n_embd": 64,
+  "n_head": 4,
+  "n_layer": 2,
+  "ff_multiplier": 4,
+  "dropout": 0.1,
+  "bias": true,
+  "efficient_attention": true,
+  "tie_embeddings": false
+}

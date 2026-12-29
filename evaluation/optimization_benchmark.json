@@ -1,0 +1,81 @@
+{
+  "source_checkpoint": "D:\\own model\\checkpoints\\helios_latest.pt",
+  "source_checkpoint_bytes": 1515448,
+  "inference_checkpoint": "D:\\own model\\checkpoints\\helios_inference.pt",
+  "inference_checkpoint_bytes": 501756,
+  "inference_checkpoint_size_reduction": 0.6689058285074776,
+  "inference_checkpoint_export_seconds": 0.005188199982512742,
+  "device": "cpu",
+  "precision": "fp32",
+  "comparison_process_peak_cuda_memory_bytes": null,
+  "timing_note": "Warmup is performed before batch timing. CUDA peak memory is for the comparison process with both FP32 models resident. Values are local microbenchmarks and depend on hardware and prompt length.",
+  "variants": {
+    "manual_attention_fp32": {
+      "device": "cpu",
+      "elapsed_seconds": 0.22917840001173317,
+      "quality": {
+        "response_loss": 4.189675563260129,
+        "response_perplexity": 66.00137421573078,
+        "exact_match_accuracy": 0.0,
+        "exact_matches": 0,
+        "examples": 6,
+        "max_logit_difference_vs_manual": 0.0
+      },
+      "batch_inference": {
+        "batch_size": 2,
+        "repeats": 3,
+        "mean_batch_latency_seconds": 0.022398966694405924,
+        "total_generated_tokens": 72,
+        "aggregate_tokens_per_second": 1071.4779984022177
+      },
+      "parameter_memory_bytes": 473600,
+      "tensor_storage_bytes": 473600,
+      "serialized_state_dict_bytes": 499912
+    },
+    "sdpa_attention_fp32": {
+      "device": "cpu",
+      "elapsed_seconds": 0.1807420999975875,
+      "quality": {
+        "response_loss": 4.189675456599185,
+        "response_perplexity": 66.00136717596233,
+        "exact_match_accuracy": 0.0,
+        "exact_matches": 0,
+        "examples": 6,
+        "max_logit_difference_vs_manual": 1.430511474609375e-06
+      },
+      "batch_inference": {
+        "batch_size": 2,
+        "repeats": 3,
+        "mean_batch_latency_seconds": 0.01398286665789783,
+        "total_generated_tokens": 72,
+        "aggregate_tokens_per_second": 1716.3862451941693
+      },
+      "parameter_memory_bytes": 473600,
+      "tensor_storage_bytes": 473600,
+      "serialized_state_dict_bytes": 499912
+    }
+  },
+  "dynamic_int8_cpu": {
+    "status": "measured",
+    "device": "cpu",
+    "quality": {
+      "response_loss": 4.187771602680809,
+      "response_perplexity": 65.87582975482094,
+      "exact_match_accuracy": 0.0,
+      "exact_matches": 0,
+      "examples": 6,
+      "max_logit_difference_vs_manual": 0.09955692291259766
+    },
+    "batch_inference": {
+      "batch_size": 2,
+      "repeats": 3,
+      "mean_batch_latency_seconds": 0.031466199977633856,
+      "total_generated_tokens": 72,
+      "aggregate_tokens_per_second": 762.7231765214477
+    },
+    "parameter_memory_bytes": null,
+    "tensor_storage_bytes": 163892,
+    "serialized_state_dict_bytes": 213489
+  },
+  "weight_tying_note": "Weight tying is an optional model-config setting. Existing untied checkpoints cannot be safely tied without changing learned weights; train a new model with tie_embeddings=true to evaluate that tradeoff."
+}

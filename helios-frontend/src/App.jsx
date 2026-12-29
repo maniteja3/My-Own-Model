@@ -3,8 +3,8 @@ import keycloak from './keycloak'
 import { apiRequest } from './api'
 import './App.css'
 
-const MAX_INPUT_LENGTH = 100
-const MAX_NEW_TOKENS = 40
+const MAX_INPUT_LENGTH =
+  Number(import.meta.env.VITE_MAX_INPUT_LENGTH) || 100
 
 async function fetchConversations() {
   return apiRequest('/conversations?limit=50')
@@ -161,7 +161,6 @@ function App() {
 
     const requestBody = {
       message,
-      max_new_tokens: MAX_NEW_TOKENS,
     }
     if (selectedConversationId) {
       requestBody.conversation_id = selectedConversationId

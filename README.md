@@ -471,14 +471,49 @@ Run the chat route tests, including the PostgreSQL persistence case when
 .\.venv\Scripts\python.exe -m pytest .\tests\test_chat_routes.py -q
 ```
 
+## Optional: chat with Gemma on your own computer
+
+The chat screen can use Google's open Gemma model through
+[Ollama](https://ollama.com) instead of the small HELIOS model. The model runs
+on your computer and needs no API key. HELIOS stays the default.
+
+Install Ollama, then download a model once:
+
+```powershell
+ollama pull gemma4:e2b-it-qat
+```
+
+In the PowerShell window where you will start the API, select the backend
+(PostgreSQL and Keycloak are still required, as described above):
+
+```powershell
+$env:HELIOS_CHAT_BACKEND = "ollama"
+.\.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+To allow longer messages in the chat screen, set `VITE_MAX_INPUT_LENGTH=4000`
+in `helios-frontend/.env.local` and restart the frontend.
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `HELIOS_CHAT_BACKEND` | `helios` | `helios` or `ollama`. |
+| `HELIOS_OLLAMA_MODEL` | `gemma4:e2b-it-qat` | Any downloaded Ollama model. |
+| `HELIOS_OLLAMA_CONTEXT` | `8192` | Context window in tokens. |
+| `HELIOS_OLLAMA_URL` | `http://127.0.0.1:11434` | Must be on this computer. |
+
+Cloud models are rejected, so chat text and memories stay on your computer.
+Country-capital questions are still answered from the local reference data.
+To go back to HELIOS, remove `HELIOS_CHAT_BACKEND` and restart the API.
+
 ## React chat frontend
 
 The React/Vite application is in `helios-frontend/`. It uses the existing
 Keycloak SPA client, lists the authenticated user's conversations, loads
 message history, and sends chat turns to the protected `/chat` endpoint. The
 responsive UI includes a conversation sidebar, loading/error states, a compact
-composer, and generation metrics. The input is capped at 100 characters for
-the current character-level model context.
+composer, and generation metrics. The input is capped at 100 characters by
+default, which suits the character-level model context; change it with
+`VITE_MAX_INPUT_LENGTH`.
 
 Start the API in one PowerShell window, then start the frontend in another:
 

@@ -1,4 +1,4 @@
-"""Authenticated chat endpoint backed by the local HELIOS model."""
+"""Authenticated chat endpoint backed by HELIOS or a local Ollama model."""
 
 from __future__ import annotations
 
@@ -19,6 +19,7 @@ from api.memory_store import (
     MemoryService,
     PostgresMemoryStore,
 )
+from api.ollama_engine import OllamaEngine, OllamaError, build_ollama_messages
 from api.schemas import ChatRequest, ChatResponse
 
 
@@ -33,13 +34,19 @@ def create_chat_response(
     store: PostgresMemoryStore = Depends(get_memory_store),
     runtime: ChatRuntime = Depends(get_chat_runtime),
 ) -> ChatResponse:
-    context_length = runtime.engine.model.config.block_size
+    engine = runtime.engine
     try:
-        validate_current_message_fits(
-            request.message,
-            runtime.engine.tokenizer,
-            context_length,
-        )
+        if isinstance(engine, OllamaEngine):
+            if len(request.message) > engine.character_budget:
+                raise ChatInputTooLongError(
+                    "Message is too long for the configured model context window."
+                )
+        else:
+            validate_current_message_fits(
+                request.message,
+                engine.tokenizer,
+                engine.model.config.block_size,
+            )
     except ChatInputTooLongError as exc:
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
@@ -99,14 +106,23 @@ def create_chat_response(
         history_limit=12,
         memory_limit=3,
     )
-    prompt = build_chat_prompt(
-        history,
-        memories,
-        request.message,
-        user_message.id,
-        runtime.engine.tokenizer,
-        context_length,
-    )
+    if isinstance(engine, OllamaEngine):
+        prompt = build_ollama_messages(
+            history,
+            memories,
+            request.message,
+            user_message.id,
+            engine.character_budget,
+        )
+    else:
+        prompt = build_chat_prompt(
+            history,
+            memories,
+            request.message,
+            user_message.id,
+            engine.tokenizer,
+            engine.model.config.block_size,
+        )
     generation_config = runtime.generation_config
     if request.max_new_tokens is not None:
         generation_config = replace(
@@ -115,7 +131,16 @@ def create_chat_response(
         )
 
     try:
-        result = runtime.engine.generate(prompt, generation_config)
+        result = engine.generate(prompt, generation_config)
+    except OllamaError as exc:
+        logger.error("Conversation %s: %s", conversation.id, exc)
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=(
+                "The local model is unavailable. Check that Ollama is running "
+                "and the model is downloaded."
+            ),
+        ) from exc
     except (RuntimeError, ValueError) as exc:
         logger.error(
             "HELIOS generation failed for conversation %s (%s).",

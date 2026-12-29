@@ -12,6 +12,13 @@ from fastapi import HTTPException, status
 
 from api.chat_service import ChatEngine
 from api.memory_store import PostgresMemoryStore, create_store_from_environment
+from api.ollama_engine import (
+    DEFAULT_CONTEXT_TOKENS,
+    DEFAULT_MAX_NEW_TOKENS,
+    DEFAULT_MODEL,
+    DEFAULT_URL,
+    OllamaEngine,
+)
 from inference.generation_config import GenerationConfig
 from inference.inference_engine import InferenceEngine
 
@@ -21,7 +28,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass(frozen=True)
 class ChatRuntime:
-    engine: ChatEngine
+    engine: ChatEngine | OllamaEngine
     generation_config: GenerationConfig
 
 
@@ -36,8 +43,40 @@ def get_memory_store() -> PostgresMemoryStore:
         ) from exc
 
 
+def _create_ollama_runtime() -> ChatRuntime:
+    try:
+        engine = OllamaEngine(
+            model_name=os.environ.get("HELIOS_OLLAMA_MODEL", DEFAULT_MODEL),
+            base_url=os.environ.get("HELIOS_OLLAMA_URL", DEFAULT_URL),
+            context_tokens=int(
+                os.environ.get("HELIOS_OLLAMA_CONTEXT", DEFAULT_CONTEXT_TOKENS)
+            ),
+        )
+    except ValueError as exc:
+        logger.error("Invalid Ollama settings: %s", exc)
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Local model settings are invalid.",
+        ) from exc
+
+    return ChatRuntime(
+        engine=engine,
+        generation_config=GenerationConfig(max_new_tokens=DEFAULT_MAX_NEW_TOKENS),
+    )
+
+
 @lru_cache(maxsize=1)
 def get_chat_runtime() -> ChatRuntime:
+    backend = os.environ.get("HELIOS_CHAT_BACKEND", "helios").strip().lower()
+    if backend == "ollama":
+        return _create_ollama_runtime()
+    if backend != "helios":
+        logger.error("HELIOS_CHAT_BACKEND must be 'helios' or 'ollama'.")
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Chat backend setting is invalid.",
+        )
+
     project_root = Path(__file__).resolve().parent.parent
 
     def configured_path(environment_name: str, default: str) -> Path:

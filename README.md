@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HELIOS AI
 
 HELIOS AI is an educational language-model project. It starts with a small
@@ -664,3 +665,6 @@ an NVIDIA GPU. CPU training is supported, though it will be slower than
 training on a compatible GPU. A GPU build requires a supported NVIDIA GPU,
 compatible drivers, and a PyTorch build selected for that CUDA version; do
 not install one unless your hardware supports it.
+=======
+# My-Own-Model
+>>>>>>> 77a44380215f19cdce7a1db826bde08cd4ef5195

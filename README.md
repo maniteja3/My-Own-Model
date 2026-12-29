@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # HELIOS AI
 
 HELIOS AI is an educational language-model project. It starts with a small
@@ -338,7 +337,8 @@ commands in PowerShell to start a local development database (choose a
 different container name or port if those are already in use):
 
 ```powershell
-docker run --name helios-postgres-dev -e POSTGRES_USER=helios -e POSTGRES_PASSWORD=local-only-password -e POSTGRES_DB=helios -p 5432:5432 -d postgres:16
+$dbPassword = Read-Host "Choose a password for the local database"
+docker run --name helios-postgres-dev -e POSTGRES_USER=helios -e "POSTGRES_PASSWORD=$dbPassword" -e POSTGRES_DB=helios -p 5432:5432 -d postgres:16
 $ready = $false
 for ($attempt = 0; $attempt -lt 30; $attempt++) {
     Start-Sleep -Seconds 2
@@ -349,13 +349,13 @@ for ($attempt = 0; $attempt -lt 30; $attempt++) {
     }
 }
 if (-not $ready) { throw "PostgreSQL did not become ready within 60 seconds." }
-$env:HELIOS_DATABASE_URL = "postgresql://helios:local-only-password@localhost:5432/helios"
+$env:HELIOS_DATABASE_URL = "postgresql://helios:$([uri]::EscapeDataString($dbPassword))@localhost:5432/helios"
 $env:HELIOS_TEST_DATABASE_URL = $env:HELIOS_DATABASE_URL
 python -m api.apply_memory_schema
 ```
 
-The password above is only an example for a local development database; use a
-secret manager or environment configuration for anything shared or deployed.
+The password is typed at the prompt, so it is never stored in the project. Use
+a secret manager or environment configuration for anything shared or deployed.
 The environment variables apply to the current PowerShell window. Apply the
 schema after setting `HELIOS_DATABASE_URL`; the script reports success only
 after PostgreSQL has accepted the schema.
@@ -665,6 +665,3 @@ an NVIDIA GPU. CPU training is supported, though it will be slower than
 training on a compatible GPU. A GPU build requires a supported NVIDIA GPU,
 compatible drivers, and a PyTorch build selected for that CUDA version; do
 not install one unless your hardware supports it.
-=======
-# My-Own-Model
->>>>>>> 77a44380215f19cdce7a1db826bde08cd4ef5195
